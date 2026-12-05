@@ -14,6 +14,19 @@ The seeded course is exact:
 
 Night shift handover is left unfiled on purpose: required 40, sessions 25 and 30, raw sum 55 already stored. After COURSE_PCT runs, the sentence is 55 of 40, 100 percent, and the uncapped whole percent 138 stays beside the raw sum.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Own desk.** Members open courses, log sessions, and read the sentence on their own rows.
+- **Bands.** Still short, minute met, and past the minute are separate lists. Unfiled courses stay visible.
+- **Week and calendar.** Sessions sit on the day they were logged. Those views count minutes. They do not recompute the percent.
+- **Minute bar.** A copper fill for the raw sum and a tick for the required minute, in graphite or on light paper.
+- **CSV.** Download courses or sessions. The file is generated on request. Nothing is emailed.
+- **Office.** Admins and staff see every course, the job queue, audit, journal, messages, quotes, and pricing copy.
+- **Roles.** ADMIN, STAFF, and USER. Staff edits stop at roles and at deleting users.
+- **courseEnabled.** One switch. It allows or skips the filing sentence. It does not hide courses.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Middleware protects the desk, the office, and the CSV route. Roles are ADMIN, STAFF, and USER. Staff cannot edit roles or delete users; those server actions refuse the request.
